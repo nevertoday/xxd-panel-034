@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-034"
-  short_description: "旅行章印：把照片提炼成一枚小尺度多色橡皮章，配一段安静的田野注释"
+  short_description: "断墨橡皮章·专色套印·田野采集标签：把照片提炼成一枚小尺度多色橡皮章，配一段安静的田野注释"
   default_prompt: "Use $xxd-panel-034 to turn my photo into Travel Stamp Marks artwork."
 
 policy:
