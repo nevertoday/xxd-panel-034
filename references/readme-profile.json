@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 034｜Travel Stamp Marks: distils the photo's subject into one small hand-carved multicolour rubber stamp in 2–4 spot-ink colours taken from the photo — silhouette, colour blocks and carved lines with uneven strokes, broken ink, paper showing through and slight misregistration — placed off-centre on warm, lightly fibred paper with wide whitespace. A short title, a No. number and two or three keywords in small typewriter type sit like a field note aligned to the stamp's edge. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-034 or asks for a rubber stamp, block-print stamp mark or travel field-note look from a photo.",
+  "skill_description": "XXD Panel 034｜Broken-Ink Rubber Stamp · Spot-Colour Overprint · Field Tag: distils the photo's subject into one small hand-carved multicolour rubber stamp in 2–4 spot-ink colours taken from the photo — silhouette, colour blocks and carved lines with uneven strokes, broken ink, paper showing through and slight misregistration — placed off-centre on warm, lightly fibred paper with wide whitespace. A short title, a No. number and two or three keywords in small typewriter type sit like a field note aligned to the stamp's edge. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-034 or asks for a rubber stamp, block-print stamp mark or travel field-note look from a photo. Formerly Travel Stamp Marks.",
   "short_description": "断墨橡皮章·专色套印·田野采集标签：把照片提炼成一枚小尺度多色橡皮章，配一段安静的田野注释",
   "zh-CN": {
     "name": "断墨橡皮章·专色套印·田野采集标签",
@@ -8,7 +8,7 @@
     "points": [
       {
         "title": "车行全靠小字交代",
-        "text": "「used car lot」就是二手车行。穿西装的小猴子那张，章里只留了它和墙角的字，背后的车一辆也没画，留出来的空全靠这行小字把现场补齐。",
+        "text": "「used car lot」就是二手车行。穿西装的小猴子那张，章里只留了它和墙上的两个数字，背后的车一辆也没画，留出来的空全靠这行小字把现场补齐。",
         "sample": "sample-01.jpg"
       },
       {
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Travel Stamp Marks",
+    "name": "Broken-Ink Rubber Stamp · Spot-Colour Overprint · Field Tag",
+    "old_name": "Travel Stamp Marks",
+    "open": "A whole scene gets shrunk down into a multicolour rubber stamp, with broken ink letting the paper show through. A number and a few short lines of typewriter text beside it make the page read like field notes.",
+    "points": [
+      {
+        "title": "Three words build the car lot",
+        "text": "Take the picture of the little monkey in a suit. The stamp keeps only the monkey and the two numbers on the wall, leaving out every single car in the background. All that empty space gets its setting from a short typewriter phrase: “used car lot”.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "The uninked arm draws the eye",
+        "text": "In the picture of the person shielding their face in a car, the brightest part is where no ink went down at all. The denim in front and the car window are stamped in blue, while the hair and top are printed in black. The arm is left mostly bare in the paper colour. Your eye hits the back of the hand first, then slides over to the blue window.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "Cap the palette at two to four spot colours and place the rubber stamp off-centre, leaving the opposite corner open for small typewriter text. Keeping the colours restrained lets the broken ink and slight misregistration stand out, so every overprint layer stays distinct. With the stamp and the text each holding their own side, the layout feels clean without looking empty.",
+    "trick_prompt": "Pale cream fibred paper ground; simplify the main subject into a hand-carved multicolour rubber stamp using two to four spot-colour overprint layers taken from the original photo, keeping broken ink, paper showing through, and slight misregistration; place the stamp off-centre, with a number and a short note set in small typewriter text in the opposite corner.",
+    "when": "Everyday photos with only a few main colours work well here: a figurine on a desk, a coffee cup in the car, or car light trails on a night road.",
     "tagline": "Distils a photo into one small multicolour rubber stamp with a quiet field note beside it.",
     "look": "The subject loses its extra detail and keeps only the structure and direction that make it recognisable, carved as a small stamp of silhouette, colour blocks and cut lines, printed in two to four spot colours taken from the photo. The impression shows uneven carved lines, broken ink, paper showing through, chipped edges and slight misregistration, stamped on warm pale paper with fine fibres and surrounded by wide whitespace; it can sit off-centre, touch the edge or be partly cropped. Beside it is a field note in small typewriter type: a short title, a No. number and two or three keywords.",
     "traits": ["2–4 spot inks", "Hand-carved lines", "Warm paper", "Stamp print", "Quiet notes"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "旅のスタンプ印",
-    "tagline": "写真を小さな多色ゴム版スタンプにまとめ、静かなフィールドノートを添えます。",
+    "name": "かすれた消しゴムはんこ・特色の重ね刷り・採集ラベル",
+    "old_name": "旅のスタンプ印",
+    "open": "写真の風景を丸ごと1つの多色消しゴムはんこに縮め、インクのかすれから紙の地をのぞかせます。脇にタイプライター風の番号や短い注釈を数行添えれば、書き残したフィールドノートのような仕上がりです。",
+    "points": [
+      {
+        "title": "小さな文字が語る中古車店",
+        "text": "スーツ姿の子ザルの1枚です。印影に残っているのは子ザルと壁の2つの数字だけで、後ろの車は1台も描かれていません。「used car lot」は中古車販売店という意味で、空いた余白に置かれたこの1行が、その場の様子をちゃんと補っています。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "インクのない腕がいちばん目立つ",
+        "text": "車内で顔を手で覆っている人の1枚です。手前のデニムと車の窓は青、髪とトップスは黒で刷られているのに、腕だけが大きく紙の色のまま残っています。いちばん明るく見えるのはインクを置かない部分で、視線はまず手の甲に止まり、そこから青い窓へとすっと流れます。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "特色の重ね刷りは2–4色に絞り、印影は中心からずらして置いて、対角の余白をタイプライター風の小さな文字のために空けておきます。色をこれくらい抑えるからこそ、インクのかすれやわずかな見当ずれがはっきり見え、どの色の層もくっきり分かれます。印影と文字がそれぞれ別の側を受け持つので、画面がすっきり引き締まり、寂しくもなりません。",
+    "trick_prompt": "淡いベージュの繊維紙を背景に、被写体を手作りの多色消しゴムはんこに単純化し、元写真から抽出した2–4色の特色の重ね刷りで表現する。かすれ、紙の地がのぞく部分、わずかな見当ずれを残す。印影は中心からずらして配置し、対角にタイプライター風の小さな文字で番号と短い注釈を並べる。",
+    "when": "メインの色数が少ない日常の写真に向いています。机の上のフィギュア、車内のコーヒーカップ、夜の道路の光の軌跡などにどうぞ。",
+    "tagline": "写真を1つの小さな多色消しゴムはんこに落とし込み、フィールドノートのような静かな注釈を添えます。",
     "look": "主役から細部を削り、見分けるのに必要な構造と流れだけを残して、シルエット、色面、彫り線で小さなスタンプに彫ります。色は写真から取った二〜四色の特色で重ね刷りします。印面には太さの揃わない彫り線、かすれ、紙の透け、欠けた縁、わずかな版ずれが残り、細い繊維の見える温かい淡色の紙に押されて、周囲は大きく余白をとります。位置は中心を外したり、端に寄せたり、一部を切ったりできます。横には小さなタイプライター書体のメモ、短いタイトル、No. 番号、二、三のキーワードが並びます。",
-    "traits": ["二〜四色の特色", "手彫りの線", "温かい紙", "スタンプ", "静かな注釈"],
+    "traits": ["特色2–4色", "手彫りの線", "温かみのある紙", "はんこの印影", "静かな注釈"],
     "good": [
       "輪郭のはっきりした旅先の単体：塔、扉、カモメ、一本の木",
       "場所の気配が強い場面：峠、小さな駅、渡し船、古い通りの一角",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "여행 스탬프 마크",
-    "tagline": "사진을 작은 다색 고무도장 하나로 줄이고, 조용한 현장 기록을 곁들입니다.",
+    "name": "끊긴 잉크 고무도장 · 별색 오버프린트 · 채집 라벨",
+    "old_name": "여행 스탬프 마크",
+    "open": "실제 사진 한 장을 다색 고무도장 하나로 줄여 찍어, 끊긴 잉크 사이로 종이 바탕이 군데군데 비쳐 보여요. 옆에 타자기로 번호와 짧은 글 몇 줄을 쳐 놓으니, 막 적어 둔 필드 노트 같아요.",
+    "points": [
+      {
+        "title": "중고차 매매장은 작은 글씨로",
+        "text": "정장을 입은 작은 원숭이 그림부터 볼게요. 그림 속 'used car lot'은 중고차 매매장이라는 뜻이에요. 도장에는 원숭이와 벽에 적힌 숫자 두 개만 남기고, 뒤편의 차는 한 대도 그리지 않았어요. 그렇게 비워 둔 대신, 이 작은 글씨 한 줄이 빠진 장면을 채워 줘요.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "제일 눈에 띄는 잉크 없는 팔",
+        "text": "차 안에서 얼굴을 가린 사람 그림이에요. 보통 가장 밝은 곳은 잉크를 찍지 않은 자리죠. 앞쪽의 데님 천과 차창은 파란색으로, 머리카락과 상의는 검은색으로 채웠는데, 팔은 종이 색 그대로 크게 비워 뒀어요. 시선이 먼저 손등에 닿았다가 그대로 파란 창으로 미끄러지듯 옮겨 가요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "색은 2–4가지 별색으로만 제한하고, 도장 자국은 중심에서 벗어나게 놓은 뒤 대각선 반대편을 작은 타자기 글씨 자리로 비워 둬요. 색을 아껴 써야 끊긴 잉크와 미세한 색 맞춤 어긋남이 또렷하게 보이고, 별색 오버프린트의 각 층도 분명하게 나뉘어요. 도장과 글씨가 각자 한쪽을 맡으니 화면이 깔끔하면서도 허전하지 않아요.",
+    "trick_prompt": "연한 베이지색 섬유 질감 종이 바탕, 주 피사체를 다색 수제 고무도장으로 단순화. 원본 이미지에서 추출한 2–4가지 색의 별색 오버프린트, 끊긴 잉크와 비쳐 보이는 종이, 미세한 색 맞춤 어긋남 유지. 도장 자국은 중심에서 벗어나게 배치하고, 대각선 반대편에 작은 타자기 글꼴로 번호와 짧은 주석을 정렬.",
+    "when": "주된 색이 적은 일상 사진에 바로 쓰면 좋아요: 책상 위 피규어, 차 안의 커피컵, 밤길의 자동차 불빛 궤적.",
+    "tagline": "사진을 작은 다색 고무도장 하나로 줄여 찍고, 조용한 필드 노트를 곁들입니다.",
     "look": "주인공에서 세부를 덜어내고 알아보는 데 필요한 구조와 흐름만 남겨 실루엣, 색면, 새김선으로 작은 도장을 새깁니다. 색은 사진에서 가져온 두세 가지에서 네 가지까지의 별색으로 겹쳐 찍습니다. 도장 자국에는 굵기가 고르지 않은 새김선, 끊긴 잉크, 비치는 종이, 이 빠진 가장자리, 살짝 어긋난 색판이 남고, 가는 섬유가 보이는 따뜻한 연한 종이 위에 찍혀 주변에 넓은 여백을 둡니다. 위치는 한쪽으로 치우치거나 가장자리에 붙거나 일부가 잘릴 수 있습니다. 옆에는 작은 타자기 글꼴로 짧은 제목, No. 번호, 두세 개의 키워드가 적힌 메모가 놓입니다.",
-    "traits": ["2–4가지 별색", "손으로 새긴 선", "따뜻한 종이", "도장 자국", "조용한 메모"],
+    "traits": ["2–4가지 별색", "손으로 새긴 선", "따뜻한 톤 종이", "도장 자국", "차분한 주석"],
     "good": [
       "윤곽이 분명한 여행지의 단일 대상: 탑, 문, 갈매기, 나무 한 그루",
       "장소감이 뚜렷한 장면: 고갯길, 작은 역, 나룻배, 옛 골목 한쪽",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "أختام السفر",
-    "tagline": "يختزل الصورة إلى ختم مطاطي صغير متعدد الألوان ترافقه ملاحظة ميدانية هادئة.",
+    "name": "ختم بحبر متقطع · طباعة متراكبة بألوان طباعة خاصة · بطاقة رصد",
+    "old_name": "أختام السفر",
+    "open": "مشهد واقعي كامل اختُزل في ختم مطاطي متعدد الألوان، يتقطع فيه الحبر فيظهر الورق من تحته. وبجانبه بضعة أسطر مع رقم بخط الآلة الكاتبة، كأنها ملاحظة ميدانية.",
+    "points": [
+      {
+        "title": "ساحة السيارات في سطر صغير",
+        "text": "في صورة القرد الصغير بالبدلة، تظهر عبارة «used car lot»، أي ساحة لبيع السيارات المستعملة. لم يبقَ في الختم سوى القرد والرقمين المكتوبين على الجدار، ولم تُرسم خلفه سيارة واحدة. هذا السطر الصغير وحده يملأ الفراغ ويكمّل المشهد.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "الذراع بلا حبر هي الأبرز",
+        "text": "في صورة الشخص الذي يحجب وجهه داخل السيارة، يظهر واضحاً أن أكثر المساحات سطوعاً هي غالباً تلك التي لم يصلها الحبر. طُبعت نافذة السيارة وقماش الدنيم في المقدّمة بالأزرق، والشعر والقميص بالأسود، بينما بقيت مساحة واسعة من الذراع بلون الورق. عند النظر إلى الصورة، تتجه العين أولاً إلى ظاهر اليد، ثم تنزلق نحو النافذة الزرقاء.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "احصر الألوان في لونين إلى أربعة ألوان طباعة خاصة، وضع الختم منزاحاً عن المركز لتترك الزاوية المقابلة لسطور الآلة الكاتبة الصغيرة. حين تكون الألوان بهذا الانضباط، يظهر تقطّع الحبر والإزاحة الطفيفة بوضوح، وتنفصل كل طبقة في الطباعة المتراكبة عن غيرها. وبذلك يشغل الختم طرفاً والنص طرفاً آخر، فيبدو التكوين متماسكاً لا فارغاً.",
+    "trick_prompt": "خلفية من ورق ليفي بلون بيج فاتح، الموضوع مختزل في ختم مطاطي يدوي متعدد الألوان، طباعة متراكبة بلونين إلى أربعة ألوان طباعة خاصة مستخلصة من الصورة الأصلية، مع الحفاظ على تقطّع الحبر وظهور الورق من تحته والإزاحة الطفيفة؛ الختم منزاح عن المركز، وفي الزاوية المقابلة رقم وملاحظة قصيرة بخط آلة كاتبة صغير.",
+    "when": "تصلح مباشرة للصور اليومية ذات الألوان الرئيسية القليلة: مجسم على مكتب، كوب قهوة داخل سيارة، أو خطوط أضواء السيارات على طريق ليلي.",
+    "tagline": "يختزل الصورة في ختم مطاطي صغير متعدد الألوان، وبجانبه ملاحظة ميدانية هادئة.",
     "look": "تُحذف التفاصيل الزائدة من الموضوع ولا يبقى إلا البنية والاتجاه اللذان يجعلانه معروفاً، فيُحفر ختماً صغيراً من ظل وكتل لونية وخطوط محفورة، ويُطبع بلونين إلى أربعة ألوان خاصة مأخوذة من الصورة. تظهر في الأثر خطوط محفورة متفاوتة السماكة وحبر متقطع وورق يشف من تحته وحواف مثلومة وانزياح خفيف بين الألوان، مختوماً على ورق فاتح دافئ بألياف دقيقة وحوله فراغ واسع، وقد يكون بعيداً عن المركز أو ملاصقاً للحافة أو مقصوصاً جزئياً. وبجانبه ملاحظة بخط آلة كاتبة صغير: عنوان قصير ورقم No. وكلمتان أو ثلاث.",
-    "traits": ["2–4 أحبار خاصة", "خطوط محفورة يدوياً", "ورق دافئ", "أثر الختم", "ملاحظات هادئة"],
+    "traits": ["2–4 ألوان طباعة خاصة", "خطوط محفورة يدوياً", "ورق دافئ اللون", "طبعة ختم", "ملاحظات هادئة"],
     "good": [
       "عنصر سفر منفرد بحدود واضحة: برج، باب، نورس، شجرة",
       "مشاهد لها حس مكان قوي: ممر جبلي، محطة صغيرة، عبّارة، زاوية شارع قديم",

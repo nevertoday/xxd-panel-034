@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 034｜Travel Stamp Marks
+# XXD Panel 034｜Broken-Ink Rubber Stamp · Spot-Colour Overprint · Field Tag
 
 **Distils a photo into one small multicolour rubber stamp with a quiet field note beside it.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A whole scene gets shrunk down into a multicolour rubber stamp, with broken ink letting the paper show through. A number and a few short lines of typewriter text beside it make the page read like field notes.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090719303784104086"><img src="./assets/examples/sample-01.jpg" alt="Three words build the car lot"></a><br><strong>Three words build the car lot</strong><br>Take the picture of the little monkey in a suit. The stamp keeps only the monkey and the two numbers on the wall, leaving out every single car in the background. All that empty space gets its setting from a short typewriter phrase: “used car lot”.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The uninked arm draws the eye"><br><strong>The uninked arm draws the eye</strong><br>In the picture of the person shielding their face in a car, the brightest part is where no ink went down at all. The denim in front and the car window are stamped in blue, while the hair and top are printed in black. The arm is left mostly bare in the paper colour. Your eye hits the back of the hand first, then slides over to the blue window.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Cap the palette at two to four spot colours and place the rubber stamp off-centre, leaving the opposite corner open for small typewriter text. Keeping the colours restrained lets the broken ink and slight misregistration stand out, so every overprint layer stays distinct. With the stamp and the text each holding their own side, the layout feels clean without looking empty.
+
+Copy this line:
+
+> Pale cream fibred paper ground; simplify the main subject into a hand-carved multicolour rubber stamp using two to four spot-colour overprint layers taken from the original photo, keeping broken ink, paper showing through, and slight misregistration; place the stamp off-centre, with a number and a short note set in small typewriter text in the opposite corner.
+
+**When to use it:** Everyday photos with only a few main colours work well here: a figurine on a desk, a coffee cup in the car, or car light trails on a night road.
+
+**Formerly:** Travel Stamp Marks<br>**Keywords:** 2–4 spot inks · Hand-carved lines · Warm paper · Stamp print · Quiet notes
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 034 prompt.
 
-- **What it looks like:** The subject loses its extra detail and keeps only the structure and direction that make it recognisable, carved as a small stamp of silhouette, colour blocks and cut lines, printed in two to four spot colours taken from the photo. The impression shows uneven carved lines, broken ink, paper showing through, chipped edges and slight misregistration, stamped on warm pale paper with fine fibres and surrounded by wide whitespace; it can sit off-centre, touch the edge or be partly cropped. Beside it is a field note in small typewriter type: a short title, a No. number and two or three keywords.
-- **Keywords:** 2–4 spot inks · Hand-carved lines · Warm paper · Stamp print · Quiet notes
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -25,7 +25,7 @@
 
 <table>
   <tr>
-    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090719303784104086"><img src="./assets/examples/sample-01.jpg" alt="车行全靠小字交代"></a><br><strong>车行全靠小字交代</strong><br>「used car lot」就是二手车行。穿西装的小猴子那张，章里只留了它和墙角的字，背后的车一辆也没画，留出来的空全靠这行小字把现场补齐。</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090719303784104086"><img src="./assets/examples/sample-01.jpg" alt="车行全靠小字交代"></a><br><strong>车行全靠小字交代</strong><br>「used car lot」就是二手车行。穿西装的小猴子那张，章里只留了它和墙上的两个数字，背后的车一辆也没画，留出来的空全靠这行小字把现场补齐。</td>
     <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="不涂墨的手臂最抢眼"><br><strong>不涂墨的手臂最抢眼</strong><br>最亮的往往是没印墨的地方。车里挡脸的女孩那张，前头那片牛仔布和车窗都印成了蓝色，头发和上衣涂成了黑色，手臂却大片空着纸色。看过去的时候，目光先撞上手背，再滑向蓝窗。</td>
   </tr>
 </table>
